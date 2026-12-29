@@ -1,9 +1,9 @@
 Package: com.ginsu.docksearch
 Name: DockSearch
-Version: 0.0.1
+Version: 3.0.0
 Architecture: iphoneos-arm
 Description: Adds a browser search bar to the dock!
 Maintainer: Ginsu
 Author: Ginsu
 Section: Tweaks
-Depends: dev.theos.orion14, firmware (>= 14.0), com.ginsu.libgscommon, preferenceloader
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)

@@ -1,19 +1,16 @@
-ARCHS = arm64 arm64e
-THEOS_DEVICE_IP = root@localhost -p 2222
+export ARCHS = arm64 arm64e
+export TARGET = iphone:clang:26.5:15.0
+
+ROOTLESS ?= 0
 INSTALL_TARGET_PROCESSES = SpringBoard
-TARGET = iphone:clang:14.4:14
-PACKAGE_VERSION = 2.1.3
+export PACKAGE_VERSION = 3.0.0
+
+ifeq ($(ROOTLESS),1)
+	export THEOS_PACKAGE_SCHEME = rootless
+endif
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = DockSearch
-
-DockSearch_LIBRARIES = gsutils
-DockSearch_PRIVATE_FRAMEWORKS = SpringBoardHome SpringBoard SearchUI MaterialKit
-DockSearch_FILES = $(shell find Sources/DockSearch -name '*.swift') $(shell find Sources/DockSearchC -name '*.m' -o -name '*.c' -o -name '*.mm' -o -name '*.cpp')
-DockSearch_SWIFTFLAGS = -ISources/DockSearchC/include
-DockSearch_CFLAGS = -fobjc-arc -ISources/DockSearchC/include
-
-include $(THEOS_MAKE_PATH)/tweak.mk
-SUBPROJECTS += docksearch
+SUBPROJECTS += DockSearch
+SUBPROJECTS += DockSearchPrefs
 include $(THEOS_MAKE_PATH)/aggregate.mk

@@ -1,0 +1,13 @@
+/*
+  Localizable.strings
+  DockSearchPrefs
+*/
+
+"SEARCH_ENGINE" = "Search engine";
+"SEARCH_ENGINE_DESC" = "Choose where searches go";
+"SEARCH_ENGINE_FOOTER" = "YouTube searches open in the YouTube app. The others open in your default browser.";
+"APPEARANCE" = "Appearance";
+"BACKGROUND" = "Search bar background";
+"BACKGROUND_DESC" = "Show the search bar's blurred background.";
+"BELOW_ICONS" = "Search bar below icons";
+"BELOW_ICONS_DESC" = "Put the search bar below the icons in the dock.";
