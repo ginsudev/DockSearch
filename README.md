@@ -2,6 +2,12 @@
 
 A web search bar in the dock, for iOS 15 and later.
 
+<p>
+  <img src="Screenshots/home.png" width="240" alt="DockSearch in the dock on the Home Screen">
+  <img src="Screenshots/search.png" width="240" alt="Typing a search with the dock raised above the keyboard">
+  <img src="Screenshots/below-icons.png" width="240" alt="The search bar below the dock's icons, without its background">
+</p>
+
 ## Features
 
 - **Search from the Home Screen.** Tap the bar and the dock moves up above the keyboard. Type a search, or a full web address to open it.
